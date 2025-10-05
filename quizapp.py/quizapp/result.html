@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 60%;
+      margin: 50px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .question {
+      margin: 20px 0;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz App</h1>
+    <form id="quizForm">
+      <div class="question">
+        <p>1. What does HTML stand for?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+          <label><input type="radio" name="q1" value="b"> High Text Machine Language</label>
+          <label><input type="radio" name="q1" value="c"> Hyperlinks and Text Markup Language</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2. Which language is used for styling web pages?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> HTML</label>
+          <label><input type="radio" name="q2" value="b"> CSS</label>
+          <label><input type="radio" name="q2" value="c"> Python</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3. Inside which HTML element do we put JavaScript?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a">&lt;js&gt;</label>
+          <label><input type="radio" name="q3" value="b">&lt;script&gt;</label>
+          <label><input type="radio" name="q3" value="c">&lt;javascript&gt;</label>
+        </div>
+      </div>
+
+      <button type="button" onclick="checkAnswers()">Submit</button>
+    </form>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function checkAnswers() {
+      let score = 0;
+      const answers = { q1: "a", q2: "b", q3: "b" };
+      const form = document.forms["quizForm"];
+      
+      for (let key in answers) {
+        if (form[key].value === answers[key]) {
+          score++;
+        }
+      }
+
+      document.getElementById("result").innerText = 
+        "You scored " + score + " out of " + Object.keys(answers).length;
+    }
+  </script>
+</body>
+</html>

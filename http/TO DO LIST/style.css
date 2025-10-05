@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:pink;
+    margin: 12;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items:  center;
+}
+
+.todo-container {
+   background: #fff;
+   padding: 30px;
+   border-radius: 8px;
+   box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+   width: 300px; 
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background-color: #27ae60;
+    border: none;
+    color:white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background:pink#eeeeee;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 4px;
+
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}

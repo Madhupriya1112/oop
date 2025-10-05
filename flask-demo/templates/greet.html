@@ -1,0 +1,11 @@
+{% entends "layout.html %"}
+
+{% block body %}
+    <p>hello,
+        {% if name %}
+            {{ name }}</p>
+        {% else %}
+            World
+        {% endif %}
+    <p>Address, {{address}}</p>
+{% endblock %}
