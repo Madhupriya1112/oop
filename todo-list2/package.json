@@ -1,0 +1,12 @@
+{
+  "name": "todolist-app",
+  "version": "1.0.0",
+  "description": "A simple To-Do List application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {},
+  "author": "Your Name",
+  "license": "MIT"
+}

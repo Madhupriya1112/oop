@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <h1>MY TODO LIST</h1>
+
+    <form action = "/add" method="post">
+        <input type="text" name="task" placeholder="Enter new task" required>
+        <button type="Submit">Add</button>
+    </form>
+{% endblock %}
